@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "shifty-hotbar",
+  "version": "${version}",
+  "name": "Shifty Hotbar (UNOFFICIAL)",
+  "description": "Shift inventory rows and columns into the hotbar with configurable controls.",
+  "authors": [
+    "Kir_Antipov"
+  ],
+  "contact": {
+    "website": "https://github.com/JustHari01/Shifty-Hotbar-1.21.1-Fabric-Port",
+    "sources": "https://github.com/JustHari01/Shifty-Hotbar-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Shifty-Hotbar-1.21.1-Fabric-Port/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/shifty-hotbar/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.kir.shiftyhotbar.ShiftyHotbar"
+    ],
+    "modmenu": [
+      "dev.kir.shiftyhotbar.compat.modmenu.ModMenuCompat"
+    ]
+  },
+  "mixins": [
+    "shifty-hotbar.compat.mixins.json",
+    "shifty-hotbar.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "suggests": {
+    "cloth-config": ">=15",
+    "modmenu": "*",
+    "inventoryprofilesnext": "*"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.kir.shiftyhotbar.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerInventoryMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
